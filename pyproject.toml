@@ -1,0 +1,14 @@
+[project]
+name = "jira-excel-normalizer"
+version = "1.0.0"
+description = "Cross-platform desktop app for normalising Jira-exported Excel files."
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.6,<7",
+    "openpyxl>=3.1,<4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
